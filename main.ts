@@ -2,10 +2,11 @@
 // directory's game/ folder, plain static files a desktop browser loads offline (game/index.html
 // and its ES modules, no library and no network request), and this entrypoint hands it in: it
 // copies game/ and screenshots/ from beside this file to /output and writes /output/dossier.json,
-// the summary the judge reads, with the vendored make.fun library. FARLIGHT is a first-person
-// spaceflight game: pilot a light-sail skiff through a drifting asteroid field, charting
-// unmapped sectors, collecting starlight and docking at waystations. Put your 3 or 4 PNG or JPEG
-// screenshots in screenshots/ (the first by name is the cover) and run it.
+// the summary the judge reads, with the vendored make.fun library. FARLIGHT is a route-planning
+// game about the ship SS CANTICLE crossing a dark nebula to open the Meridian Gate: every leg burns
+// fuel, every comet skim risks the hull, six relay beacons must be relit in turn, and scans and
+// dated contracts shape each next move — all against a nightfall front closing in. Put your 3 or 4
+// PNG or JPEG screenshots in screenshots/ (the first by name is the cover) and run it.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
